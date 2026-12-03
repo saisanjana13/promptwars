@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "CareerOS — Your Personal Career Operating System for college students to discover career paths, build roadmaps, upskill, ship projects, and land internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
